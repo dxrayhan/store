@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexStore | Modern E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Nex<span>Store</span></h1>
+            <div class="cart-icon" id="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h2>Upgrade Your Lifestyle</h2>
+            <p>Discover our curated collection of premium gadgets and accessories.</p>
+        </div>
+    </header>
+
+    <!-- Main Store Section -->
+    <main class="container">
+        <h2 class="section-title">Our Products</h2>
+        <div class="product-grid" id="product-grid">
+            <!-- Products will be injected here by JavaScript -->
+        </div>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <i class="fas fa-times close-cart" id="close-cart"></i>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-amount">$0.00</span>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Overlay for Cart -->
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bottom Image Box Bigger</title>
+
+<style>
+    /* ===== Bottom Section ===== */
+    .image-footer-section {
+        display: flex;
+        justify-content: center;
+        padding: 15px 0;  /* a little more space */
+        background: #f2f2f2;
+    }
+
+    .image-box {
+        background: #ffffff;
+        padding: 20px 25px; /* bigger padding */
+        border-radius: 12px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        text-align: center;
+        animation: slideUp 0.6s ease;
+    }
+
+    .box-title {
+        font-size: 16px;  /* bigger text */
+        font-weight: bold;
+        margin-bottom: 12px;
+        color: #333;
+    }
+
+    .image-row {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+
+    .image-row img {
+        width: 100px;   /* bigger images */
+        height: 100px;  /* bigger images */
+        object-fit: cover;
+        border-radius: 8px;
+        transition: transform 0.25s ease;
+    }
+
+    .image-row img:hover {
+        transform: scale(1.08);
+    }
+
+    .fb-button {
+        display: inline-block;
+        padding: 6px 16px;
+        background: #1877f2;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 5px;
+        font-size: 13px;
+        transition: background 0.3s;
+    }
+
+    .fb-button:hover {
+        background: #145dbf;
+    }
+
+    @keyframes slideUp {
+        from { opacity: 0; transform: translateY(12px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- YOUR WEBSITE CONTENT ABOVE -->
+
+<!-- ===== BOTTOM BOX WITH "MADE BY" TITLE ===== -->
+<div class="image-footer-section">
+    <div class="image-box">
+        <div class="box-title">Made by</div>
+
+        <div class="image-row">
+            <img src="https://scontent.fdac182-1.fna.fbcdn.net/v/t39.30808-1/591609192_817801257736132_1890391585644772549_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=103&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeEQ8wV7kaI0iel1od19MBctsj6LaK2rKkmyPotorasqSVw_iNZeo5KORYwcFpskWRUZgEGnUtdrMjbxmX0E7WkN&_nc_ohc=FGrXascURwQQ7kNvwEZFvoB&_nc_oc=AdmUKxEesJeZs9fRw21VXBFOSL3cbkzQrHDZv164SwlocmsjeCGXdVDXoa1-4wz9Dmk&_nc_zt=24&_nc_ht=scontent.fdac182-1.fna&_nc_gid=_YC_ZEd7cCpTHNLWyWzN2g&oh=00_AfnDm7XwNJVBcuibHRsam8xwGhMWq24gf5-4pI6urTQvfQ&oe=6949EA5B" alt="Image 1">
+            <img src="https://scontent.fdac182-1.fna.fbcdn.net/v/t39.30808-1/585544911_1170910978566008_915630737720379880_n.jpg?stp=cp6_dst-jpg_s200x200_tt6&_nc_cat=105&ccb=1-7&_nc_sid=1d2534&_nc_eui2=AeFm6MJtOyd1Do_H2nyf94LmPbkeFdOiRuU9uR4V06JG5a8FCydvypog9LfPNJqKsjuJbG2vL6-srcl4BOvpmENk&_nc_ohc=GZ-gSaoEowMQ7kNvwE_2Nmf&_nc_oc=AdnZLVElvdb8HLazOsEjw4PgIyQuCKqJCxX9uRE_6gWF4DF5VtdaORiQdDncZgHAfpI&_nc_zt=24&_nc_ht=scontent.fdac182-1.fna&_nc_gid=U2JWSU9V_LWogq8RXETqMA&oh=00_AflePQ7jRH-E6RAnZswtByjnweuSHNEg34Lf6OjRGuE_0g&oe=694A0085" alt="Image 2">
+        </div>
+
+        <a href="https://www.facebook.com/SR.Rayhan69/" target="_blank" class="fb-button">
+            Facebook
+            
+
+        
+            <a href="https://www.facebook.com/main.hossain.2024" target="_blank" class="fb-button">
+            Facebook
+            
+        </a>
+    </div>
+</div>
+<!-- ===== END ===== -->
+
+</body>
+</html>
+
+    
+</body>
+</html>
